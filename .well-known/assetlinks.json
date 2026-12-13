@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.snopysnopy65stack.pdfapp",
+      "sha256_cert_fingerprints": ["24:8E:7C:3D:5A:A7:D6:98:73:EF:1A:D4:80:EC:3A:FE:29:1D:6B:B2:B1:52:33:3A:F5:BD:89:7B:79:4C:76:9A"]
+    }
+  }
+]
